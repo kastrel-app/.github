@@ -1,0 +1,20 @@
+name: Feature request
+description: An idea for something Kastrel should do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to do?
+      description: The thing you are trying to get done, not only how. There may be a simpler way.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could it work?
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: For example in r2modman, by hand, or not at all.

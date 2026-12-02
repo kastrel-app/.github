@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and help
+    url: https://github.com/kastrel-app/kastrel/discussions
+    about: Setting things up, how something works, ideas you want to talk about first.
+  - name: Security problem
+    url: https://github.com/kastrel-app/kastrel/security/advisories/new
+    about: Please report it privately, not as an issue.

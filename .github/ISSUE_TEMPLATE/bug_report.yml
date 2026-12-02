@@ -1,0 +1,52 @@
+name: Bug report
+description: Something does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting it. Please check the open issues first; adding to an existing one helps more than a duplicate.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1. Open the profile ...
+        2. Click ...
+        3. ...
+  - type: input
+    id: version
+    attributes:
+      label: Kastrel version
+      description: Settings, Updates, "Installed version".
+      placeholder: "0.3.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options:
+        - Windows
+        - Linux
+        - macOS
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      description: And the mods involved, or the profile code, if it is about a game.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Troubleshooting info and log
+      description: For problems in a game, paste what Settings, Debugging, "Copy troubleshooting info" and "Copy log" put on your clipboard.
+      render: text
