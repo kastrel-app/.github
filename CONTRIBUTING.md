@@ -26,6 +26,10 @@ Open an issue with the feature form, or start a thread in [Discussions](https://
 
 Every pull request is reviewed by [CodeRabbit](https://coderabbit.ai) and by a maintainer. CodeRabbit's findings have to be fixed, or answered in the thread when they are wrong, and all threads resolved before a pull request can be merged. Pull requests are squashed into one commit, so the title should say what changes, in plain English.
 
+## AI tools
+
+The projects here are developed with AI coding tools, and contributions made with them are welcome too. What counts is the result: you understand what you submit, it has tests, and it passes the review like any other change. Issues and discussions about whether AI should be used here will be closed.
+
 ## Style
 
 - Code and comments in English. Texts shown to players in every supported language.
